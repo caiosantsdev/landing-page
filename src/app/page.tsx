@@ -56,6 +56,9 @@ export default function Home() {
             <a href="#projetos" className="px-8 py-4 border border-zinc-300 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 rounded-xl font-medium hover:bg-zinc-200 dark:hover:bg-zinc-800 transition-all">
               Ver projetos
             </a>
+            <a href="https://wa.me/5571983627631" target="_blank" rel="noopener noreferrer" className="px-8 py-4 border border-indigo-600 dark:border-indigo-400 text-indigo-600 dark:text-indigo-400 rounded-xl font-medium hover:bg-indigo-600 hover:text-white transition-all flex items-center gap-2">
+              <span>📱</span> Falar no WhatsApp
+            </a>
           </div>
         </div>
       </section>
