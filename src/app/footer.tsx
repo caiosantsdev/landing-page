@@ -3,7 +3,7 @@
 import { useState } from 'react';
 
 export default function Footer() {
-  const [year] = useState<number>(new Date().getFullYear());
+  const [year] = useState<number>(2026);
 
   return (
     <footer className="border-t border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 py-8 px-4">
