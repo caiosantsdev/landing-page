@@ -20,15 +20,15 @@ https://landing-page-sipa.vercel.app
 
 ## 🛠️ Stack
 
-| Camada | Tecnologia |
-|--------|------------|
-| Framework | Next.js 16 (App Router) |
-| Linguagem | TypeScript |
-| Estilização | Tailwind CSS v4 |
-| Fontes | Geist (via next/font) |
-| Lint/Format | ESLint 9 + Prettier |
-| Git Hooks | Husky + lint-staged + commitlint |
-| Deploy | Vercel |
+| Camada      | Tecnologia                       |
+| ----------- | -------------------------------- |
+| Framework   | Next.js 16 (App Router)          |
+| Linguagem   | TypeScript                       |
+| Estilização | Tailwind CSS v4                  |
+| Fontes      | Geist (via next/font)            |
+| Lint/Format | ESLint 9 + Prettier              |
+| Git Hooks   | Husky + lint-staged + commitlint |
+| Deploy      | Vercel                           |
 
 ## 🚀 Como rodar localmente
 
