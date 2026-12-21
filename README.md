@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Landing Page Caio Santos
 
-## Getting Started
+Landing page profissional para desenvolvedor full-stack. Seções de serviços, projetos, estatísticas e contato direto via WhatsApp.
 
-First, run the development server:
+## 🔗 Link ao vivo
+
+https://landing-page-sipa.vercel.app
+
+## 📸 Funcionalidades
+
+- ✅ Hero section com call-to-action
+- ✅ Estatísticas (anos de experiência, projetos, qualidade, suporte)
+- ✅ Seção de serviços (Sites/Landing Pages, APIs, Sistemas Full-Stack)
+- ✅ Seção de projetos com links ao vivo e código
+- ✅ Seção de contato com email, GitHub e LinkedIn
+- ✅ Botão direto de WhatsApp para contato rápido
+- ✅ Design responsivo (mobile-first)
+- ✅ Modo escuro/claro automático
+- ✅ Animações sutis e transições suaves
+
+## 🛠️ Stack
+
+| Camada | Tecnologia |
+|--------|------------|
+| Framework | Next.js 16 (App Router) |
+| Linguagem | TypeScript |
+| Estilização | Tailwind CSS v4 |
+| Fontes | Geist (via next/font) |
+| Lint/Format | ESLint 9 + Prettier |
+| Git Hooks | Husky + lint-staged + commitlint |
+| Deploy | Vercel |
+
+## 🚀 Como rodar localmente
 
 ```bash
+# Instalar dependências
+npm install
+
+# Rodar em modo desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build para produção
+npm run build
+
+# Iniciar servidor de produção
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📁 Estrutura
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+landing-page/
+├── src/
+│   ├── app/
+│   │   ├── page.tsx          # Página principal (todas as seções)
+│   │   ├── footer.tsx        # Rodapé (componente cliente)
+│   │   ├── layout.tsx        # Layout raiz + metadata
+│   │   └── globals.css       # Estilos globais + Tailwind
+│   └── ...
+├── next.config.ts
+├── tailwind.config.js
+├── tsconfig.json
+└── package.json
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📜 Convenções
 
-## Learn More
+- **Commits**: Conventional Commits (`feat:`, `fix:`, `chore:`)
+- **Branch**: `master`
+- **Lint-staged**: Formata e linta arquivos no commit
 
-To learn more about Next.js, take a look at the following resources:
+## 📄 Licença
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+MIT — Use livremente para seu portfólio.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🌐 Deploy
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Hospedado na [Vercel](https://vercel.com): https://landing-page-sipa.vercel.app
